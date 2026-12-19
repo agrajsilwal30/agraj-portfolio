@@ -1,0 +1,583 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agraj Silwal | Personal Portfolio</title>
+
+    <meta name="description" content="Official personal portfolio of Agraj Silwal, a student passionate about learning, technology and personal growth.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #0b1220;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        html {
+            scroll-padding-top: 85px;
+        }
+
+        header {
+            background: rgba(11, 18, 32, 0.96);
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #26344a;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #60a5fa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+
+    /* Home Section Text */
+.hero h3 {
+    color: white;
+    font-weight: normal;
+    letter-spacing: 4px;
+    font-size: 16px;
+}
+
+.hero h1 {
+    color: white;
+    font-weight: normal;
+    font-size: clamp(42px, 8vw, 75px);
+    margin: 12px 0;
+}
+
+.hero h1 span {
+    color: white;
+    font-weight: normal;
+}
+
+.hero p {
+    max-width: 600px;
+    color: white;
+    font-size: 18px;
+    font-weight: normal;
+}
+/* AGRAJ PROFILE PHOTO */
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: none;
+    box-shadow: 0 0 25px rgba(96,165,250,0.4);
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.profile-photo:hover {
+    transform: scale(1.05);
+}
+
+
+        .btn {
+            display: inline-block;
+            margin-top: 28px;
+            padding: 13px 30px;
+            background: #2563eb;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #60a5fa;
+            transform: translateY(-3px);
+        }
+
+        section {
+            padding: 85px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 40px;
+            color: #60a5fa;
+        }
+
+       
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #000000;
+    font-size: 18px;
+    font-weight: 900;
+    text-shadow: 0px 0px 2px rgba(255,255,255,0.3);
+}
+
+/* About Section Text */
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.about p {
+    color: white;
+    font-weight: normal;
+}
+}
+
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: #172338;
+            padding: 30px 20px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #263b59;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #60a5fa;
+        }
+
+        .card h3 {
+            color: #60a5fa;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .education-box {
+/* Trinity College Logo */
+.college-logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+            max-width: 700px;
+            margin: auto;
+            background: #172338;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 4px solid #60a5fa;
+            text-align: center;
+        }
+
+        .education-box p {
+            color: #cbd5e1;
+        }
+
+        .goals {
+            background: transparent;
+        }
+
+        .goals ul {
+            max-width: 650px;
+            margin: auto;
+            color: #cbd5e1;
+            list-style: none;
+        }
+
+        .goals li {
+            background: #172338;
+            padding: 13px 20px;
+            margin: 12px 0;
+            border-radius: 8px;
+        }
+
+        .goals li::before {
+            content: "✦ ";
+            color: #60a5fa;
+        }
+
+        
+/* Contact Section */
+.contact {
+    text-align: center;
+    color: #000000;
+    font-weight: bold;
+}
+
+.contact h2,
+.contact h3,
+.contact p,
+.contact a {
+    color: #000000 !important;
+    font-weight: 900;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+.contact .btn {
+    color: white !important;
+}
+
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #080e19;
+            color: #94a3b8;
+            border-top: 1px solid #26344a;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+                font-size: 12px;
+            }
+
+            section {
+                padding: 65px 7%;
+            }
+
+            .hero {
+                min-height: 75vh;
+            }
+        }
+/* Background Image for Entire Website */
+body {
+    background-image: url("mybackground.jpg.jfif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+section {
+    background-color: transparent;
+}
+/* Small and Centered Prince Photo */
+.trust-photo {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 15px;
+    border: none;
+}
+
+/* Center the Trust Card */
+.trust-card {
+    text-align: center;
+    margin: auto;
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+       
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#goals">Goals</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>  
+
+
+<section class="hero" id="home">
+
+    <a href="#about" class="btn">Discover More</a>
+
+    <img src="agraj.jpg.jfif"
+         alt="Agraj Silwal"
+         class="profile-photo">
+
+    <h3>WELCOME TO MY PORTFOLIO</h3>
+
+    <h1>I'm <span>Agraj Silwal</span></h1>
+
+    <p>
+        Student | Learner | Future Professional
+        <br><br>
+        Learning today, building tomorrow.
+        Explore my journey, skills, ambitions and goals.
+    </p>
+
+</section>
+
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about">
+            <p>
+                Hello! My name is <strong>Agraj Silwal</strong>.
+                I am a student passionate about learning,
+                personal growth and discovering new opportunities.
+            </p>
+
+            <br>
+
+            <p>
+                I believe education is the foundation of success.
+                I enjoy developing new skills, sharing ideas,
+                working with others and challenging myself
+                to become a better version of myself.
+            </p>
+
+            <br>
+
+            <p>
+                My goal is to gain knowledge, build confidence
+                and prepare myself for a successful future.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="card">
+                <h3>Communication</h3>
+                <p>
+                    Expressing ideas clearly and
+                    communicating effectively.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Teamwork</h3>
+                <p>
+                    Collaborating with others and
+                    contributing to shared goals.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Computer Skills</h3>
+                <p>
+                    Using digital tools and technology
+                    for learning and productivity.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    
+<!-- Education Section -->
+<section id="education">
+    <h2 class="section-title">My Education</h2>
+
+    <div class="education-box">
+<img src="trinity.png.jfif"
+     alt="Trinity College Logo"
+     class="college-logo">
+
+        <h3>🎓 Bachelor's Degree</h3>
+        <h4 style="color:#60a5fa;">
+            Trinity International College
+        </h4>
+
+        <p>Program: BSc CSIT</p>
+        <p>Currently Studying: 1st Semester</p>
+
+        <br>
+
+        <hr style="border:1px solid #263b59;">
+
+        <br>
+<img src="fss.jfif.jfif"
+     alt="Fluorescent Secondary School Logo"
+     class="college-logo">
+
+        <h3>📚 Higher Secondary Education (+2)</h3>
+        <h4 style="color:#60a5fa;">
+            Fluorescent Secondary School
+        </h4>
+
+        <p>Level: Higher Secondary (+2)</p>
+
+        <br>
+
+        <p>
+            My academic journey reflects my passion for
+            learning, technology, computer science,
+            and continuous personal development.
+        </p>
+
+    </div>
+</section>
+
+
+    <!-- Interests Section -->
+    <section id="interests">
+        <h2 class="section-title">My Interests</h2>
+
+        <div class="skills-container">
+
+            <div class="card">
+                <h3>Technology</h3>
+                <p>Exploring new technologies and digital tools.</p>
+            </div>
+
+            <div class="card">
+                <h3>Learning</h3>
+                <p>Discovering new ideas and gaining knowledge.</p>
+            </div>
+
+            <div class="card">
+                <h3>Creativity</h3>
+                <p>Thinking creatively and exploring possibilities.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Goals Section -->
+    <section class="goals" id="goals">
+        <h2 class="section-title">My Vision & Goals</h2>
+
+        <ul>
+            <li>Continue learning and improving every day.</li>
+            <li>Develop strong technical and interpersonal skills.</li>
+            <li>Explore new opportunities and experiences.</li>
+            <li>Make a positive contribution to society.</li>
+            <li>Turn my ambitions into achievements.</li>
+        </ul>
+    </section>
+<!-- Voice of Trust Section -->
+<section class="trust" id="trust">
+
+    <h2 class="section-title">Voice of Trust</h2>
+
+    <div class="trust-card">
+
+        <img src="prince.jfif.jfif"
+             alt="Prince Bhetuwal"
+             class="trust-photo">
+
+
+        <h3>Prince Bhetuwal</h3>
+
+        <p>Friend & Colleague</p>
+<div class="stars">
+            ★★★★★
+        </div>
+<p>
+            "Agraj is a dedicated, friendly and hardworking
+            person. He is always willing to learn, support
+            others and work as a team. I wish him success
+            in all his future goals."
+        </p>
+
+    
+<!-- Contact Section -->
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <h3>Agraj Silwal</h3>
+
+    <p>Student | Lifelong Learner | Future Professional</p>
+
+    <p>Location: Nepal 🇳🇵</p>
+
+    <p>
+        📧 Email:
+        <a href="mailto:agrajsilwal30@gmail.com"
+           style="color:#60a5fa;">
+           agrajsilwal30@gmail.com
+        </a>
+    </p>
+
+    <p>
+        📞 Phone:
+        <a href="tel:+9779741857177"
+           style="color:#60a5fa;">
+           9741857177
+        </a>
+    </p>
+
+    <a href="mailto:agrajsilwal30@gmail.com" class="btn">
+        Email Me
+    </a>
+
+    <a href="tel:+9779741857177" class="btn">
+        Call Me
+    </a>
+</section>
+
